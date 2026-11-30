@@ -1,26 +1,26 @@
 class Byom < Formula
   desc "Bring your own model to Claude Code: every model you can sign in to, in one session"
   homepage "https://baoengineer.github.io/byom/"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/baoengineer/byom/releases/download/v0.4.2/byom-v0.4.2-aarch64-apple-darwin.tar.gz"
-      sha256 "d92a756de2a1536e0360475ca1aa70f636bf40c1e0e33fb793c3ddf91ba17f43"
+      url "https://github.com/baoengineer/byom/releases/download/v0.4.3/byom-v0.4.3-aarch64-apple-darwin.tar.gz"
+      sha256 "7f9aede5c81003e6630b698d8852ff60d2367807a7a6ebd34ebea122282b4a56"
     else
-      url "https://github.com/baoengineer/byom/releases/download/v0.4.2/byom-v0.4.2-x86_64-apple-darwin.tar.gz"
-      sha256 "c78d1530679abb9d6fa114a65cc78be48d82939bc6cf9b236328f20c5e29d00a"
+      url "https://github.com/baoengineer/byom/releases/download/v0.4.3/byom-v0.4.3-x86_64-apple-darwin.tar.gz"
+      sha256 "4821794f6f42d20744435c12abfd4789ba7072913a0450319b53a09b46f1b0cb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/baoengineer/byom/releases/download/v0.4.2/byom-v0.4.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "545367e7fb63cc0646ec0162cb2a2c94ff10c9068c750ab1d9e1407041a89581"
+      url "https://github.com/baoengineer/byom/releases/download/v0.4.3/byom-v0.4.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b80939ede074ccbcfd63e8076c7be58ae62505ec914bd344d42eb4271df3da88"
     else
-      url "https://github.com/baoengineer/byom/releases/download/v0.4.2/byom-v0.4.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5e53bce6b25b8ea2640ec1750939137739518d364d1cade40a34eefa6cdd30c8"
+      url "https://github.com/baoengineer/byom/releases/download/v0.4.3/byom-v0.4.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "83fcdd4f5adfb1ae5028c88d41479e4a87e1d27bf0e221d26ba114919b6a31a0"
     end
   end
 
